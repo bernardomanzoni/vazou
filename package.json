@@ -1,0 +1,40 @@
+{
+  "name": "vazou",
+  "version": "0.1.0",
+  "description": "Encontra chaves secretas vazadas no build do seu frontend (dist/, .next/) antes do deploy. Finds leaked secret keys in your frontend build before you deploy.",
+  "type": "module",
+  "bin": {
+    "vazou": "bin/vazou.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "security",
+    "secrets",
+    "api-key",
+    "leak",
+    "vite",
+    "nextjs",
+    "supabase",
+    "gemini",
+    "scanner",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bernardomanzoni/vazou.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bernardomanzoni/vazou/issues"
+  },
+  "homepage": "https://github.com/bernardomanzoni/vazou#readme",
+  "license": "MIT"
+}
